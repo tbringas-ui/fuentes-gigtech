@@ -1,0 +1,663 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GigTech — Selección Tipográfica</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;1,300&family=Syne:wght@400;500;600;700&family=Space+Grotesk:wght@300;400;500&family=Geist:wght@300;400;500&family=Outfit:wght@300;400;500&family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;1,9..144,300&family=Source+Serif+4:ital,opsz,wght@0,8..60,300;0,8..60,400;1,8..60,300&family=JetBrains+Mono:wght@300;400&display=block" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+:root{
+  --black:#0A0A0B;
+  --s1:#111113;
+  --s2:#1A1A1E;
+  --s3:#2A2A2E;
+  --s4:#3A3A3E;
+  --muted:#6B6A66;
+  --white:#F5F4F0;
+  --off:#E2E0DA;
+  --cyan:#00D4FF;
+  --amber:#C8922A;
+  --ui:'DM Sans',sans-serif;
+}
+html{scroll-behavior:smooth;}
+body{
+  background:var(--black);
+  color:var(--off);
+  font-family:'DM Sans',sans-serif;
+  font-weight:300;
+  line-height:1.6;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+}
+
+/* HEADER */
+.hdr{
+  padding:56px 80px 44px;
+  border-bottom:0.5px solid var(--s2);
+  display:flex;align-items:flex-end;justify-content:space-between;
+}
+.hdr-tag{font-size:10px;color:var(--s4);letter-spacing:0.22em;text-transform:uppercase;margin-bottom:14px;}
+.hdr-title{font-size:clamp(32px,4vw,52px);font-weight:400;color:var(--white);letter-spacing:-0.025em;line-height:1.0;}
+.hdr-right{font-size:11px;color:var(--muted);text-align:right;line-height:2;}
+
+/* INTRO */
+.intro{
+  display:grid;grid-template-columns:1fr 1fr;gap:0;
+  border-bottom:0.5px solid var(--s2);
+}
+.intro-l{padding:48px 80px;border-right:0.5px solid var(--s2);}
+.intro-r{padding:48px 80px;}
+.intro-text{font-size:12px;color:var(--muted);line-height:2;max-width:480px;}
+.intro-text strong{color:var(--off);font-weight:400;}
+.criteria{margin-top:0;}
+.crit-item{
+  display:flex;align-items:flex-start;gap:10px;
+  padding:10px 0;border-bottom:0.5px solid var(--s2);
+  font-size:11px;color:var(--muted);line-height:1.5;
+}
+.crit-item:last-child{border-bottom:none;}
+.crit-dot{width:5px;height:5px;border-radius:50%;flex-shrink:0;margin-top:4px;}
+
+/* SECTION DIVIDER */
+.section-divider{
+  padding:20px 80px;
+  background:var(--s1);
+  border-bottom:0.5px solid var(--s2);
+  border-top:0.5px solid var(--s2);
+  display:flex;align-items:center;gap:16px;
+}
+.sec-div-label{font-size:9px;color:var(--s3);letter-spacing:0.25em;text-transform:uppercase;}
+.sec-div-line{flex:1;height:0.5px;background:var(--s2);}
+
+/* FONT CARD */
+.font-card{
+  border-bottom:0.5px solid var(--s2);
+  padding:64px 80px;
+  position:relative;
+}
+.font-card:last-of-type{border-bottom:none;}
+
+.fc-header{display:flex;align-items:center;gap:16px;margin-bottom:44px;}
+.fc-num{font-size:10px;color:var(--s3);letter-spacing:0.2em;width:20px;flex-shrink:0;}
+.fc-name{font-size:13px;color:var(--white);font-weight:400;letter-spacing:0.02em;}
+.fc-type{
+  font-size:9px;color:var(--s4);letter-spacing:0.18em;
+  text-transform:uppercase;padding:3px 10px;border:0.5px solid var(--s2);
+}
+.fc-badge{
+  font-size:9px;padding:3px 10px;border:0.5px solid;
+  letter-spacing:0.1em;margin-left:auto;
+}
+.badge-top{color:var(--cyan);border-color:var(--cyan);}
+.badge-strong{color:var(--amber);border-color:var(--amber);}
+.badge-serif{color:var(--s4);border-color:var(--s2);}
+.badge-current{color:var(--s3);border-color:var(--s2);}
+
+/* SPECIMEN */
+.specimen{
+  display:grid;grid-template-columns:1fr 1fr;
+  gap:0;border:0.5px solid var(--s2);margin-bottom:36px;
+}
+.spec-dark{background:var(--black);padding:44px 40px;border-right:0.5px solid var(--s2);}
+.spec-light{background:#EEECEA;padding:44px 40px;}
+.spec-mode{font-size:8px;letter-spacing:0.18em;text-transform:uppercase;margin-bottom:22px;}
+.mode-d{color:var(--s3);}
+.mode-l{color:#8A8A86;}
+
+.name-display{line-height:0.93;letter-spacing:-0.04em;margin-bottom:22px;}
+.statement{line-height:1.12;margin-bottom:18px;}
+.divline{width:26px;height:0.5px;background:var(--cyan);margin-bottom:14px;}
+.divline-d{width:26px;height:0.5px;background:rgba(10,10,11,0.2);margin-bottom:14px;}
+.bodytext{font-family:'DM Sans',sans-serif;font-size:11px;line-height:1.85;color:var(--muted);}
+.bodytext-l{font-family:'DM Sans',sans-serif;font-size:11px;line-height:1.85;color:#5A5A56;}
+.data-row{
+  display:flex;align-items:baseline;gap:6px;
+  margin-top:20px;padding-top:18px;border-top:0.5px solid var(--s2);
+}
+.data-row-l{border-top-color:rgba(10,10,11,0.1);}
+.dnum{font-family:'JetBrains Mono',monospace;font-size:26px;font-weight:300;color:var(--white);letter-spacing:-0.03em;line-height:1;}
+.dnum-l{color:#0A0A0B;}
+.dunit{font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:300;color:var(--muted);}
+.dunit-l{color:#888;}
+.dlabel{font-family:'DM Sans',sans-serif;font-size:10px;color:var(--s4);letter-spacing:0.04em;line-height:1.4;}
+.dlabel-l{color:#8A8A86;}
+
+/* REASONING */
+.reasoning{
+  display:grid;grid-template-columns:1fr 1fr 1fr;
+  gap:0;border:0.5px solid var(--s2);
+}
+.rsn{padding:24px 28px;border-right:0.5px solid var(--s2);}
+.rsn:last-child{border-right:none;}
+.rsn-label{font-size:9px;color:var(--s3);letter-spacing:0.2em;text-transform:uppercase;margin-bottom:12px;}
+.rsn-text{font-size:11px;color:var(--muted);line-height:1.85;}
+.rsn-text strong{color:var(--off);font-weight:400;}
+
+/* FINAL */
+.final{
+  padding:72px 80px;
+  background:var(--s1);
+  border-top:0.5px solid var(--s2);
+}
+.final-grid{
+  display:grid;grid-template-columns:1fr 1fr;
+  gap:0;margin-top:48px;border:0.5px solid var(--s2);
+}
+.final-l{padding:44px 40px;background:var(--black);border-right:0.5px solid var(--s2);}
+.final-r{padding:44px 40px;}
+.final-label{font-size:9px;color:var(--s3);letter-spacing:0.22em;text-transform:uppercase;margin-bottom:28px;}
+.srow{
+  display:flex;align-items:baseline;gap:14px;
+  padding:13px 0;border-bottom:0.5px solid var(--s2);
+}
+.srow:last-child{border-bottom:none;}
+.srole{font-size:9px;color:var(--s4);letter-spacing:0.14em;text-transform:uppercase;width:72px;flex-shrink:0;}
+.sfont{font-size:11px;color:var(--muted);}
+.sfont strong{color:var(--off);font-weight:400;}
+
+@media(max-width:900px){
+  .hdr,.intro-l,.intro-r,.font-card,.final{padding:44px 36px;}
+  .intro,.specimen,.reasoning,.final-grid{grid-template-columns:1fr;}
+  .intro-l{border-right:none;border-bottom:0.5px solid var(--s2);}
+  .spec-dark{border-right:none;border-bottom:0.5px solid var(--s2);}
+  .rsn{border-right:none;border-bottom:0.5px solid var(--s2);}
+  .rsn:last-child{border-bottom:none;}
+  .final-l{border-right:none;border-bottom:0.5px solid var(--s2);}
+  .section-divider{padding:16px 36px;}
+}
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<div class="hdr">
+  <div>
+    <div class="hdr-tag">GigTech — Selección Tipográfica</div>
+    <div class="hdr-title">La fuente que define<br>una categoría.</div>
+  </div>
+  <div class="hdr-right">
+    8 opciones evaluadas<br>
+    Sans-serif + Serif<br>
+    <span style="color:var(--s4);">v2.0</span>
+  </div>
+</div>
+
+<!-- INTRO -->
+<div class="intro">
+  <div class="intro-l">
+    <div class="intro-text">
+      El objetivo no es verse bien.<br>
+      El objetivo es que <strong>el término GigTech imponga</strong>.<br><br>
+      Que cuando alguien lo lea en LinkedIn, en una presentación de directorio, en un paper — lo lea como una <strong>categoría establecida</strong>.<br><br>
+      La tipografía es la primera señal de si algo es <strong>un producto o una idea</strong>. GigTech es una idea. Necesita la fuente que lo diga sin que nadie lo note.
+    </div>
+  </div>
+  <div class="intro-r">
+    <div class="criteria">
+      <div class="crit-item"><div class="crit-dot" style="background:var(--cyan);"></div><span><strong style="color:var(--off);font-weight:400;">Impacto en feed</strong> — ¿detiene el scroll?</span></div>
+      <div class="crit-item"><div class="crit-dot" style="background:var(--cyan);"></div><span><strong style="color:var(--off);font-weight:400;">Autoridad</strong> — ¿suena a definición?</span></div>
+      <div class="crit-item"><div class="crit-dot" style="background:var(--cyan);"></div><span><strong style="color:var(--off);font-weight:400;">Legibilidad</strong> — ¿de 12px a 120px?</span></div>
+      <div class="crit-item"><div class="crit-dot" style="background:var(--cyan);"></div><span><strong style="color:var(--off);font-weight:400;">Espíritu Apple</strong> — geometría limpia, precisión</span></div>
+      <div class="crit-item"><div class="crit-dot" style="background:var(--cyan);"></div><span><strong style="color:var(--off);font-weight:400;">Unicidad</strong> — reconocible, no genérica</span></div>
+      <div class="crit-item"><div class="crit-dot" style="background:var(--amber);"></div><span>Sin fuentes de código como display principal</span></div>
+      <div class="crit-item"><div class="crit-dot" style="background:var(--amber);"></div><span>Sin fuentes de lifestyle, fashion o decorativas</span></div>
+    </div>
+  </div>
+</div>
+
+<!-- ─── SANS-SERIFS ─── -->
+<div class="section-divider">
+  <span class="sec-div-label">Sans-serif · Foco principal</span>
+  <div class="sec-div-line"></div>
+  <span class="sec-div-label">5 opciones</span>
+</div>
+
+<!-- 01 DM SANS -->
+<div class="font-card">
+  <div class="fc-header">
+    <span class="fc-num">01</span>
+    <span class="fc-name">DM Sans</span>
+    <span class="fc-type">Sans · Geométrica · Variable</span>
+    <span class="fc-badge badge-top">FAVORITA</span>
+  </div>
+  <div class="specimen">
+    <div class="spec-dark">
+      <div class="spec-mode mode-d">Oscuro</div>
+      <div class="name-display" style="font-family:'DM Sans',sans-serif;font-size:clamp(52px,6.5vw,90px);font-weight:400;color:var(--white);">Gig<br>Tech</div>
+      <div class="statement" style="font-family:'DM Sans',sans-serif;font-size:clamp(17px,2vw,26px);font-weight:300;color:var(--off);letter-spacing:-0.015em;">The gig economy doesn't fail.<br>It fails to be read.</div>
+      <div class="divline"></div>
+      <div class="bodytext">Intelligence layer for the gig economy.<br>Not a product. Not a service.<br>The system behind the system.</div>
+      <div class="data-row">
+        <span class="dnum">72</span><span class="dunit">%</span>
+        <span class="dlabel">sin acceso a crédito<br>formal en LATAM</span>
+      </div>
+    </div>
+    <div class="spec-light">
+      <div class="spec-mode mode-l">Claro · post LinkedIn</div>
+      <div class="name-display" style="font-family:'DM Sans',sans-serif;font-size:clamp(36px,4.5vw,64px);font-weight:400;color:#0A0A0B;line-height:0.95;letter-spacing:-0.035em;margin-bottom:20px;">The gig economy<br>doesn't fail.<br><span style="color:#999;">It fails<br>to be read.</span></div>
+      <div class="divline-d"></div>
+      <div class="bodytext-l">GigTech · intelligence layer · 2025</div>
+      <div class="data-row data-row-l">
+        <span class="dnum dnum-l" style="font-family:'DM Sans',sans-serif;font-weight:300;font-size:22px;letter-spacing:-0.02em;">Living Tariff</span>
+        <span class="dlabel dlabel-l">new concept</span>
+      </div>
+    </div>
+  </div>
+  <div class="reasoning">
+    <div class="rsn">
+      <div class="rsn-label">Por qué es la favorita</div>
+      <div class="rsn-text">Es la fuente que más se acerca al <strong>espíritu de SF Pro de Apple</strong> sin ser SF Pro. Geometría perfecta, peso visual excelente a tamaños grandes, neutralidad que transmite inteligencia sin esfuerzo. A 80px en negro sobre negro tiene una presencia de sistema que muy pocas fuentes logran. <strong>Es la que viste en el header</strong> y la que más impactó.</div>
+    </div>
+    <div class="rsn">
+      <div class="rsn-label">Contexto de uso</div>
+      <div class="rsn-text">Funciona perfectamente como <strong>fuente única del sistema</strong>: display, subtítulos, cuerpo, labels. Tres pesos (300, 400, 500) cubren todo sin necesitar una segunda familia. En posts de LinkedIn a tamaños grandes, el tracking apretado (-0.03em a -0.04em) la convierte en una declaración, no en un titular.</div>
+    </div>
+    <div class="rsn">
+      <div class="rsn-label">Riesgo</div>
+      <div class="rsn-text">Como toda sans-serif, <strong>transmite sistema más que autoridad editorial</strong>. Si el objetivo es sonar a "categoría académica" o "publicación de referencia", una serif ayuda más. Pero si el objetivo es sonar a <strong>voz que define el mercado desde adentro</strong> — como Stripe, Linear, o la propia Apple — DM Sans es la respuesta correcta.</div>
+    </div>
+  </div>
+</div>
+
+<!-- 02 PLUS JAKARTA SANS -->
+<div class="font-card">
+  <div class="fc-header">
+    <span class="fc-num">02</span>
+    <span class="fc-name">Plus Jakarta Sans</span>
+    <span class="fc-type">Sans · Geométrica · Moderna</span>
+    <span class="fc-badge badge-strong">MUY FUERTE</span>
+  </div>
+  <div class="specimen">
+    <div class="spec-dark">
+      <div class="spec-mode mode-d">Oscuro</div>
+      <div class="name-display" style="font-family:'Plus Jakarta Sans',sans-serif;font-size:clamp(52px,6.5vw,90px);font-weight:400;color:var(--white);">Gig<br>Tech</div>
+      <div class="statement" style="font-family:'Plus Jakarta Sans',sans-serif;font-size:clamp(17px,2vw,26px);font-weight:300;color:var(--off);letter-spacing:-0.015em;">The gig economy doesn't fail.<br>It fails to be read.</div>
+      <div class="divline"></div>
+      <div class="bodytext">Intelligence layer for the gig economy.<br>Not a product. Not a service.<br>The system behind the system.</div>
+      <div class="data-row">
+        <span class="dnum">72</span><span class="dunit">%</span>
+        <span class="dlabel">sin acceso a crédito<br>formal en LATAM</span>
+      </div>
+    </div>
+    <div class="spec-light">
+      <div class="spec-mode mode-l">Claro · post LinkedIn</div>
+      <div class="name-display" style="font-family:'Plus Jakarta Sans',sans-serif;font-size:clamp(36px,4.5vw,64px);font-weight:400;color:#0A0A0B;line-height:0.95;letter-spacing:-0.03em;margin-bottom:20px;">The gig economy<br>doesn't fail.<br><span style="color:#999;">It fails<br>to be read.</span></div>
+      <div class="divline-d"></div>
+      <div class="bodytext-l">GigTech · intelligence layer · 2025</div>
+      <div class="data-row data-row-l">
+        <span class="dnum dnum-l" style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:300;font-size:22px;letter-spacing:-0.02em;">Living Tariff</span>
+        <span class="dlabel dlabel-l">new concept</span>
+      </div>
+    </div>
+  </div>
+  <div class="reasoning">
+    <div class="rsn">
+      <div class="rsn-label">Por qué es fuerte</div>
+      <div class="rsn-text">Plus Jakarta Sans tiene una <strong>geometría más pronunciada y con más personalidad</strong> que DM Sans. Las terminaciones de los caracteres tienen una curvatura ligeramente más expresiva que le da carácter propio sin perder limpieza. En titulares grandes tiene una presencia notable. Muy usada por <strong>marcas de datos y fintech premium</strong> de nueva generación.</div>
+    </div>
+    <div class="rsn">
+      <div class="rsn-label">Contexto de uso</div>
+      <div class="rsn-text">Funciona como fuente de identidad completa igual que DM Sans. La diferencia es que <strong>tiene más carácter propio</strong> — es más difícil de confundir con otras sans-serifs genéricas. Si DM Sans es Apple, Plus Jakarta Sans es la versión con algo más de personalidad. Muy buena opción para el nombre GigTech en el banner.</div>
+    </div>
+    <div class="rsn">
+      <div class="rsn-label">Versus DM Sans</div>
+      <div class="rsn-text">La elección entre DM Sans y Plus Jakarta Sans es <strong>una decisión de carácter, no de calidad</strong>. DM Sans es más neutral y más Apple. Plus Jakarta Sans es más propia y más expresiva. Ambas funcionan perfectamente. Se recomienda que el jefe las vea lado a lado y elija por intuición — las dos son la respuesta correcta.</div>
+    </div>
+  </div>
+</div>
+
+<!-- 03 SYNE -->
+<div class="font-card">
+  <div class="fc-header">
+    <span class="fc-num">03</span>
+    <span class="fc-name">Syne</span>
+    <span class="fc-type">Sans · Geométrica · Distintiva</span>
+    <span class="fc-badge badge-strong">MÁS DIFERENTE</span>
+  </div>
+  <div class="specimen">
+    <div class="spec-dark">
+      <div class="spec-mode mode-d">Oscuro</div>
+      <div class="name-display" style="font-family:'Syne',sans-serif;font-size:clamp(52px,6.5vw,90px);font-weight:500;color:var(--white);letter-spacing:-0.03em;">Gig<br>Tech</div>
+      <div class="statement" style="font-family:'Syne',sans-serif;font-size:clamp(17px,2vw,26px);font-weight:400;color:var(--off);letter-spacing:-0.01em;">The gig economy doesn't fail.<br>It fails to be read.</div>
+      <div class="divline"></div>
+      <div class="bodytext">Intelligence layer for the gig economy.<br>Not a product. Not a service.<br>The system behind the system.</div>
+      <div class="data-row">
+        <span class="dnum">72</span><span class="dunit">%</span>
+        <span class="dlabel">sin acceso a crédito<br>formal en LATAM</span>
+      </div>
+    </div>
+    <div class="spec-light">
+      <div class="spec-mode mode-l">Claro · post LinkedIn</div>
+      <div class="name-display" style="font-family:'Syne',sans-serif;font-size:clamp(36px,4.5vw,64px);font-weight:500;color:#0A0A0B;line-height:0.95;letter-spacing:-0.025em;margin-bottom:20px;">The gig economy<br>doesn't fail.<br><span style="color:#999;">It fails<br>to be read.</span></div>
+      <div class="divline-d"></div>
+      <div class="bodytext-l">GigTech · intelligence layer · 2025</div>
+      <div class="data-row data-row-l">
+        <span class="dnum dnum-l" style="font-family:'Syne',sans-serif;font-weight:500;font-size:22px;letter-spacing:-0.015em;">Living Tariff</span>
+        <span class="dlabel dlabel-l">new concept</span>
+      </div>
+    </div>
+  </div>
+  <div class="reasoning">
+    <div class="rsn">
+      <div class="rsn-label">Por qué es distinta</div>
+      <div class="rsn-text">Syne tiene una geometría <strong>ligeramente irregular e imperfecta de forma intencional</strong> — algunos caracteres tienen proporciones únicas que la hacen inmediatamente reconocible. Nadie la confunde con otra fuente. En titulares grandes es muy impactante. Es la favorita de marcas de datos y research en Europa que quieren <strong>sonar nuevas sin sonar a startup</strong>.</div>
+    </div>
+    <div class="rsn">
+      <div class="rsn-label">Contexto de uso</div>
+      <div class="rsn-text">Funciona mejor en <strong>pesos medios (500-600) para display</strong>. A diferencia de DM Sans, Syne no funciona tan bien en cuerpo de texto largo — sus proporciones son para titulares. La combinación ideal sería Syne para el nombre GigTech y los statements principales, con DM Sans para el cuerpo y los labels del sistema.</div>
+    </div>
+    <div class="rsn">
+      <div class="rsn-label">Riesgo</div>
+      <div class="rsn-text">Su irregularidad es una <strong>apuesta de diferenciación</strong>. Si el jefe quiere algo que claramente suene a "nuevo término de la industria" — Syne ayuda porque es reconocible y no suena a nada que ya existe. Si prefiere la autoridad de lo establecido, DM Sans o Plus Jakarta Sans son más seguras. Syne es para quien quiere ser <strong>inconfundible</strong>.</div>
+    </div>
+  </div>
+</div>
+
+<!-- 04 SPACE GROTESK -->
+<div class="font-card">
+  <div class="fc-header">
+    <span class="fc-num">04</span>
+    <span class="fc-name">Space Grotesk</span>
+    <span class="fc-type">Sans · Geométrica · Técnica</span>
+    <span class="fc-badge badge-serif">TÉCNICA · DATA</span>
+  </div>
+  <div class="specimen">
+    <div class="spec-dark">
+      <div class="spec-mode mode-d">Oscuro</div>
+      <div class="name-display" style="font-family:'Space Grotesk',sans-serif;font-size:clamp(52px,6.5vw,90px);font-weight:400;color:var(--white);letter-spacing:-0.03em;">Gig<br>Tech</div>
+      <div class="statement" style="font-family:'Space Grotesk',sans-serif;font-size:clamp(17px,2vw,26px);font-weight:300;color:var(--off);letter-spacing:-0.015em;">The gig economy doesn't fail.<br>It fails to be read.</div>
+      <div class="divline"></div>
+      <div class="bodytext">Intelligence layer for the gig economy.<br>Not a product. Not a service.<br>The system behind the system.</div>
+      <div class="data-row">
+        <span class="dnum">72</span><span class="dunit">%</span>
+        <span class="dlabel">sin acceso a crédito<br>formal en LATAM</span>
+      </div>
+    </div>
+    <div class="spec-light">
+      <div class="spec-mode mode-l">Claro · post LinkedIn</div>
+      <div class="name-display" style="font-family:'Space Grotesk',sans-serif;font-size:clamp(36px,4.5vw,64px);font-weight:400;color:#0A0A0B;line-height:0.95;letter-spacing:-0.03em;margin-bottom:20px;">The gig economy<br>doesn't fail.<br><span style="color:#999;">It fails<br>to be read.</span></div>
+      <div class="divline-d"></div>
+      <div class="bodytext-l">GigTech · intelligence layer · 2025</div>
+      <div class="data-row data-row-l">
+        <span class="dnum dnum-l" style="font-family:'Space Grotesk',sans-serif;font-weight:300;font-size:22px;letter-spacing:-0.02em;">Living Tariff</span>
+        <span class="dlabel dlabel-l">new concept</span>
+      </div>
+    </div>
+  </div>
+  <div class="reasoning">
+    <div class="rsn">
+      <div class="rsn-label">Por qué funciona</div>
+      <div class="rsn-text">Space Grotesk tiene un <strong>toque técnico sin ser monoespaciada</strong>. Sus caracteres tienen una precisión casi mecánica que la hace ideal para contextos de datos e inteligencia. Es muy usada por marcas de <strong>crypto, datos, y plataformas técnicas premium</strong>. Tiene el ADN de Grotesk clásico con una personalidad contemporánea.</div>
+    </div>
+    <div class="rsn">
+      <div class="rsn-label">Contexto de uso</div>
+      <div class="rsn-text">Perfecta si GigTech quiere posicionarse en el <strong>cruce entre tecnología y análisis</strong>. En titulares grandes en oscuro tiene una presencia muy sólida. Funciona bien en todos los tamaños. Combina especialmente bien con JetBrains Mono para los números — ambas tienen un ritmo técnico que se complementa.</div>
+    </div>
+    <div class="rsn">
+      <div class="rsn-label">Diferencia clave</div>
+      <div class="rsn-text">Si DM Sans suena a <strong>Apple</strong>, Space Grotesk suena a <strong>plataforma de datos</strong>. Es más técnica, menos universal. Eso puede ser una ventaja si GigTech quiere diferenciarse claramente del resto de las voces de LinkedIn que usan fuentes más neutras. Más nicho, más precisa en su posicionamiento.</div>
+    </div>
+  </div>
+</div>
+
+<!-- 05 OUTFIT -->
+<div class="font-card">
+  <div class="fc-header">
+    <span class="fc-num">05</span>
+    <span class="fc-name">Outfit</span>
+    <span class="fc-type">Sans · Geométrica · Versátil</span>
+    <span class="fc-badge badge-serif">EQUILIBRADA</span>
+  </div>
+  <div class="specimen">
+    <div class="spec-dark">
+      <div class="spec-mode mode-d">Oscuro</div>
+      <div class="name-display" style="font-family:'Outfit',sans-serif;font-size:clamp(52px,6.5vw,90px);font-weight:400;color:var(--white);letter-spacing:-0.035em;">Gig<br>Tech</div>
+      <div class="statement" style="font-family:'Outfit',sans-serif;font-size:clamp(17px,2vw,26px);font-weight:300;color:var(--off);letter-spacing:-0.01em;">The gig economy doesn't fail.<br>It fails to be read.</div>
+      <div class="divline"></div>
+      <div class="bodytext">Intelligence layer for the gig economy.<br>Not a product. Not a service.<br>The system behind the system.</div>
+      <div class="data-row">
+        <span class="dnum">72</span><span class="dunit">%</span>
+        <span class="dlabel">sin acceso a crédito<br>formal en LATAM</span>
+      </div>
+    </div>
+    <div class="spec-light">
+      <div class="spec-mode mode-l">Claro · post LinkedIn</div>
+      <div class="name-display" style="font-family:'Outfit',sans-serif;font-size:clamp(36px,4.5vw,64px);font-weight:400;color:#0A0A0B;line-height:0.95;letter-spacing:-0.03em;margin-bottom:20px;">The gig economy<br>doesn't fail.<br><span style="color:#999;">It fails<br>to be read.</span></div>
+      <div class="divline-d"></div>
+      <div class="bodytext-l">GigTech · intelligence layer · 2025</div>
+      <div class="data-row data-row-l">
+        <span class="dnum dnum-l" style="font-family:'Outfit',sans-serif;font-weight:300;font-size:22px;letter-spacing:-0.02em;">Living Tariff</span>
+        <span class="dlabel dlabel-l">new concept</span>
+      </div>
+    </div>
+  </div>
+  <div class="reasoning">
+    <div class="rsn">
+      <div class="rsn-label">Por qué incluirla</div>
+      <div class="rsn-text">Outfit tiene la <strong>geometría más redonda y accesible</strong> del grupo. Es extremadamente legible a todos los tamaños, funciona en cuerpo largo y en titulares, y tiene una neutralidad que nunca distrae. Es la fuente que <strong>más gente encontraría familiar sin saber por qué</strong> — eso puede ser una ventaja para llegar a audiencias amplias.</div>
+    </div>
+    <div class="rsn">
+      <div class="rsn-label">Contexto de uso</div>
+      <div class="rsn-text">La mejor opción si el objetivo es <strong>máxima legibilidad y accesibilidad</strong>. En posts con mucho texto, en la presentación interna, en contextos donde la claridad importa más que el impacto visual. También funciona muy bien en versiones de texto corrido de los conceptos que GigTech quiere establecer.</div>
+    </div>
+    <div class="rsn">
+      <div class="rsn-label">Limitación</div>
+      <div class="rsn-text">Su accesibilidad es también su limitación: <strong>es menos distintiva que las otras opciones</strong>. No va a detener el scroll por sí sola — necesita que el contenido haga ese trabajo. Es la fuente más segura del grupo pero no la más memorable. Recomendada como <strong>fuente de cuerpo combinada con otra de display</strong>.</div>
+    </div>
+  </div>
+</div>
+
+<!-- ─── SERIFS ─── -->
+<div class="section-divider">
+  <span class="sec-div-label">Serif · Referencia editorial</span>
+  <div class="sec-div-line"></div>
+  <span class="sec-div-label">2 opciones · para evaluar contraste</span>
+</div>
+
+<!-- 06 FRAUNCES -->
+<div class="font-card">
+  <div class="fc-header">
+    <span class="fc-num">06</span>
+    <span class="fc-name">Fraunces</span>
+    <span class="fc-type">Serif · Variable · Óptica</span>
+    <span class="fc-badge badge-serif">MAYOR IMPACTO EDITORIAL</span>
+  </div>
+  <div class="specimen">
+    <div class="spec-dark">
+      <div class="spec-mode mode-d">Oscuro</div>
+      <div class="name-display" style="font-family:'Fraunces',serif;font-size:clamp(52px,6.5vw,90px);font-weight:400;color:var(--white);">Gig<br>Tech</div>
+      <div class="statement" style="font-family:'Fraunces',serif;font-size:clamp(17px,2vw,26px);font-weight:300;color:var(--off);">The gig economy doesn't fail.<br>It fails to be read.</div>
+      <div class="divline"></div>
+      <div class="bodytext">Intelligence layer for the gig economy.<br>Not a product. Not a service.<br>The system behind the system.</div>
+      <div class="data-row">
+        <span class="dnum">72</span><span class="dunit">%</span>
+        <span class="dlabel">sin acceso a crédito<br>formal en LATAM</span>
+      </div>
+    </div>
+    <div class="spec-light">
+      <div class="spec-mode mode-l">Claro · post LinkedIn</div>
+      <div class="name-display" style="font-family:'Fraunces',serif;font-size:clamp(36px,4.5vw,64px);font-weight:400;color:#0A0A0B;line-height:1.0;letter-spacing:-0.02em;margin-bottom:20px;">The gig economy<br>doesn't fail.<br><span style="color:#999;">It fails<br>to be read.</span></div>
+      <div class="divline-d"></div>
+      <div class="bodytext-l">GigTech · intelligence layer · 2025</div>
+      <div class="data-row data-row-l">
+        <span class="dnum dnum-l" style="font-family:'Fraunces',serif;font-weight:300;font-size:22px;">Living Tariff</span>
+        <span class="dlabel dlabel-l">new concept</span>
+      </div>
+    </div>
+  </div>
+  <div class="reasoning">
+    <div class="rsn">
+      <div class="rsn-label">Cuándo tiene sentido</div>
+      <div class="rsn-text">Si el jefe quiere que GigTech suene a <strong>categoría académica o publicación de referencia</strong> — Fraunces es la herramienta. Es la que más autoridad editorial transmite del grupo. The Economist, MIT Technology Review. <strong>Cuando aparece en el feed, se lee como definición, no como opinión</strong>. Nadie la confunde con marketing.</div>
+    </div>
+    <div class="rsn">
+      <div class="rsn-label">Contraste con las sans</div>
+      <div class="rsn-text">En un feed donde el 95% de los perfiles usan sans-serifs, <strong>aparecer con una serif bien aplicada detiene el scroll de forma inmediata</strong>. Genera el mismo efecto que cuando The New York Times o The Economist aparecen en medio de contenido de redes sociales — la mente lo registra como algo distinto y más serio.</div>
+    </div>
+    <div class="rsn">
+      <div class="rsn-label">Para este proyecto</div>
+      <div class="rsn-text">Si el jefe viene del mundo Apple y prefiere la limpieza de las sans, Fraunces puede sentirse <strong>demasiado cargada</strong>. La recomendación es evaluarla como opción de acento — usar Fraunces solo para el nombre GigTech en el banner y las frases más importantes, con DM Sans para todo lo demás. <strong>Dos fuentes, dos roles</strong>.</div>
+    </div>
+  </div>
+</div>
+
+<!-- 07 SOURCE SERIF 4 -->
+<div class="font-card">
+  <div class="fc-header">
+    <span class="fc-num">07</span>
+    <span class="fc-name">Source Serif 4</span>
+    <span class="fc-type">Serif · Variable · Adobe / Apple</span>
+    <span class="fc-badge badge-serif">MÁS CERCANA A APPLE</span>
+  </div>
+  <div class="specimen">
+    <div class="spec-dark">
+      <div class="spec-mode mode-d">Oscuro</div>
+      <div class="name-display" style="font-family:'Source Serif 4',serif;font-size:clamp(52px,6.5vw,90px);font-weight:400;color:var(--white);">Gig<br>Tech</div>
+      <div class="statement" style="font-family:'Source Serif 4',serif;font-size:clamp(17px,2vw,26px);font-weight:300;color:var(--off);">The gig economy doesn't fail.<br>It fails to be read.</div>
+      <div class="divline"></div>
+      <div class="bodytext">Intelligence layer for the gig economy.<br>Not a product. Not a service.<br>The system behind the system.</div>
+      <div class="data-row">
+        <span class="dnum">72</span><span class="dunit">%</span>
+        <span class="dlabel">sin acceso a crédito<br>formal en LATAM</span>
+      </div>
+    </div>
+    <div class="spec-light">
+      <div class="spec-mode mode-l">Claro · post LinkedIn</div>
+      <div class="name-display" style="font-family:'Source Serif 4',serif;font-size:clamp(36px,4.5vw,64px);font-weight:400;color:#0A0A0B;line-height:1.0;letter-spacing:-0.02em;margin-bottom:20px;">The gig economy<br>doesn't fail.<br><span style="color:#999;">It fails<br>to be read.</span></div>
+      <div class="divline-d"></div>
+      <div class="bodytext-l">GigTech · intelligence layer · 2025</div>
+      <div class="data-row data-row-l">
+        <span class="dnum dnum-l" style="font-family:'Source Serif 4',serif;font-weight:300;font-size:22px;">Living Tariff</span>
+        <span class="dlabel dlabel-l">new concept</span>
+      </div>
+    </div>
+  </div>
+  <div class="reasoning">
+    <div class="rsn">
+      <div class="rsn-label">La conexión Apple</div>
+      <div class="rsn-text">Source Serif 4 es la fuente más cercana a <strong>New York</strong>, la serif propia de Apple que usa en sus publicaciones y en Apple Books. Tiene la misma precisión, el mismo equilibrio entre trazos finos y gruesos, la misma sensación de que <strong>lo que está escrito ahí vale la pena leer</strong>. Si el jefe aprecia Apple en todos sus detalles, va a reconocer esta fuente aunque no sepa su nombre.</div>
+    </div>
+    <div class="rsn">
+      <div class="rsn-label">Contexto de uso</div>
+      <div class="rsn-text">Es la serif más <strong>versátil del grupo</strong>. Funciona desde 12px en cuerpo hasta 120px en display sin perder carácter. Variable font — se adapta a cualquier tamaño con proporciones perfectas. Ideal para combinar con DM Sans: Source Serif 4 para el nombre y los conceptos clave, DM Sans para el sistema.</div>
+    </div>
+    <div class="rsn">
+      <div class="rsn-label">Si se elige una serif</div>
+      <div class="rsn-text">De las dos serifs presentadas, Source Serif 4 es la <strong>más compatible con el gusto Apple</strong> del jefe. Fraunces tiene más carácter y originalidad, pero Source Serif 4 tiene más autoridad y más elegancia contenida. La decisión entre las dos es: <strong>¿originalidad dramática o elegancia sobria?</strong></div>
+    </div>
+  </div>
+</div>
+
+<!-- ─── FUENTE ACTUAL ─── -->
+<div class="section-divider">
+  <span class="sec-div-label">Fuente actual · referencia</span>
+  <div class="sec-div-line"></div>
+  <span class="sec-div-label">Para comparar</span>
+</div>
+
+<!-- 08 JETBRAINS MONO -->
+<div class="font-card">
+  <div class="fc-header">
+    <span class="fc-num">08</span>
+    <span class="fc-name">JetBrains Mono</span>
+    <span class="fc-type">Monoespaciada · Código · Actual</span>
+    <span class="fc-badge badge-current">FUENTE ACTUAL</span>
+  </div>
+  <div class="specimen">
+    <div class="spec-dark">
+      <div class="spec-mode mode-d">Oscuro</div>
+      <div class="name-display" style="font-family:'JetBrains Mono',monospace;font-size:clamp(42px,5.5vw,76px);font-weight:400;color:var(--white);letter-spacing:-0.04em;">Gig<br>Tech</div>
+      <div class="statement" style="font-family:'JetBrains Mono',monospace;font-size:clamp(13px,1.6vw,20px);font-weight:300;color:var(--off);letter-spacing:-0.02em;">The gig economy doesn't fail.<br>It fails to be read.</div>
+      <div class="divline"></div>
+      <div class="bodytext" style="font-family:'JetBrains Mono',monospace;">Intelligence layer for the gig economy.<br>Not a product. Not a service.<br>The system behind the system.</div>
+      <div class="data-row">
+        <span class="dnum">72</span><span class="dunit">%</span>
+        <span class="dlabel">sin acceso a crédito<br>formal en LATAM</span>
+      </div>
+    </div>
+    <div class="spec-light">
+      <div class="spec-mode mode-l">Claro · post LinkedIn</div>
+      <div class="name-display" style="font-family:'JetBrains Mono',monospace;font-size:clamp(28px,3.5vw,50px);font-weight:400;color:#0A0A0B;line-height:1.05;letter-spacing:-0.04em;margin-bottom:20px;">The gig economy<br>doesn't fail.<br><span style="color:#999;">It fails<br>to be read.</span></div>
+      <div class="divline-d"></div>
+      <div class="bodytext-l" style="font-family:'JetBrains Mono',monospace;">GigTech · intelligence layer · 2025</div>
+      <div class="data-row data-row-l">
+        <span class="dnum dnum-l">Living Tariff</span>
+        <span class="dlabel dlabel-l">new concept</span>
+      </div>
+    </div>
+  </div>
+  <div class="reasoning">
+    <div class="rsn">
+      <div class="rsn-label">Dónde funciona bien</div>
+      <div class="rsn-text">JetBrains Mono es <strong>perfecta para números, porcentajes, fechas, versiones y labels de sistema</strong>. El espaciado monoespaciado hace que los datos se lean como output de sistema — no como decoración. Eso tiene valor real. <strong>Debe quedarse en el sistema como fuente de datos</strong>, no eliminarse.</div>
+    </div>
+    <div class="rsn">
+      <div class="rsn-label">El problema como display</div>
+      <div class="rsn-text">Fue <strong>diseñada para leer código en un editor</strong>, no para titular una categoría de industria. A tamaños grandes pierde presencia frente a las sans-serifs geométricas. En el feed de LinkedIn, entre perfiles que usan fuentes de impacto, JetBrains Mono en display se siente <strong>demasiado técnica y poco imponente</strong>.</div>
+    </div>
+    <div class="rsn">
+      <div class="rsn-label">Conclusión</div>
+      <div class="rsn-text"><strong>No eliminar — reubicar</strong>. JetBrains Mono queda como fuente de sistema para números, datos, labels y metadata. El display — el nombre GigTech, los titulares, los statements, el concepto Living Tariff — pasa a la fuente que se elija de las opciones 01 a 07. <strong>Dos fuentes con roles definidos</strong>.</div>
+    </div>
+  </div>
+</div>
+
+<!-- DECISIÓN FINAL -->
+<div class="final">
+  <div style="font-size:10px;color:var(--s4);letter-spacing:0.22em;text-transform:uppercase;margin-bottom:14px;">Próximo paso</div>
+  <div style="font-size:clamp(28px,3.5vw,44px);font-weight:400;color:var(--white);letter-spacing:-0.025em;line-height:1.05;">Elegir una fuente.<br>Construir el sistema.</div>
+  <p style="font-size:12px;color:var(--muted);margin-top:16px;max-width:560px;line-height:1.9;">Una vez definida la fuente de display, se aplica a todo: banner, presentación, posts, perfil de LinkedIn. El sistema tipográfico completo tiene tres roles.</p>
+
+  <div class="final-grid">
+    <div class="final-l">
+      <div class="final-label">Recomendación del sistema</div>
+      <div class="srow">
+        <span class="srole">DISPLAY</span>
+        <span class="sfont"><strong>DM Sans o Plus Jakarta Sans</strong> · titulares, nombre, statements</span>
+      </div>
+      <div class="srow">
+        <span class="srole">CUERPO</span>
+        <span class="sfont"><strong>DM Sans 300</strong> · párrafos, explicaciones, posts</span>
+      </div>
+      <div class="srow">
+        <span class="srole">DATOS</span>
+        <span class="sfont"><strong>JetBrains Mono 300</strong> · números, porcentajes, fechas</span>
+      </div>
+      <div style="margin-top:28px;padding-top:20px;border-top:0.5px solid var(--s2);">
+        <div style="font-size:11px;color:var(--muted);line-height:1.9;">
+          Si se quiere serif para el nombre GigTech en el banner:<br>
+          <strong style="color:var(--off);font-weight:400;">Source Serif 4</strong> para el nombre · DM Sans para todo lo demás.
+        </div>
+      </div>
+    </div>
+    <div class="final-r">
+      <div class="final-label">Orden de preferencia sugerido</div>
+      <div class="srow">
+        <span class="srole" style="color:var(--cyan);">01</span>
+        <span class="sfont"><strong>DM Sans</strong> · espíritu Apple, limpia, versátil. La más segura y la más fuerte.</span>
+      </div>
+      <div class="srow">
+        <span class="srole" style="color:var(--cyan);">02</span>
+        <span class="sfont"><strong>Plus Jakarta Sans</strong> · más personalidad que DM Sans. Para quien quiere carácter propio.</span>
+      </div>
+      <div class="srow">
+        <span class="srole">03</span>
+        <span class="sfont"><strong>Syne</strong> · la más original. Para quien quiere ser inconfundible en el feed.</span>
+      </div>
+      <div class="srow">
+        <span class="srole">04</span>
+        <span class="sfont"><strong>Space Grotesk</strong> · la más técnica. Para un posicionamiento data-first.</span>
+      </div>
+      <div class="srow">
+        <span class="srole">05</span>
+        <span class="sfont"><strong>Source Serif 4</strong> · si se quiere serif. La más Apple del grupo. Solo para el nombre en banner.</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>
